@@ -1,0 +1,13 @@
+# Gizli API anahtarları
+.env
+.streamlit/secrets.toml
+
+# Oluşturulan grafik çıktıları
+figure/
+
+# Python ve Jupyter geçici dosyaları
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
